@@ -1,7 +1,7 @@
 {
-  "versionCode": 21,
-  "versionName": "1.2.1",
-  "apk": "https://github.com/mohamedmesh99999-lang/lumma-releases/raw/main/lumma-1.2.1-release.apk",
-  "sha256": "49da8ef21065e96e0c6057be0171f88fd5475e2d06a5860052464e0b1a17aca9",
-  "notes": "أمان الجداول، المحفوظات، فلتر السعر، بحث في السيرفر، تحميل بوستات أقدم، مشاركة بلينك، وشيل الزراير الميتة"
+  "versionCode": 22,
+  "versionName": "1.2.2",
+  "apk": "https://github.com/mohamedmesh99999-lang/lumma-releases/raw/main/lumma-1.2.2.apk",
+  "sha256": "a0ebecc11c16fc6470f4cc1f3d800e5554bb3bc4978c9ba94210643db0251976",
+  "notes": "التحديث بيوصل والتطبيق مفتوح: فحص كل 5 دقايق + عند الرجوع للتطبيق + زرار «تحقق من التحديث» في حسابي"
 }
