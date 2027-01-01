@@ -1,7 +1,7 @@
 {
-  "versionCode": 19,
-  "versionName": "1.1.8",
-  "apk": "https://github.com/mohamedmesh99999-lang/lumma-releases/raw/main/lumma-1.1.8.apk",
-  "sha256": "9e7223bbb54346512b3bb6aa73935f680421f6a2d8d9347983636a8572a30f0c",
-  "notes": "إصلاح تخطيط الشاشة (الشريط السفلي رجع أفقي)، مع بلاغات البوستات والمشاركة"
+  "versionCode": 20,
+  "versionName": "1.2.0",
+  "apk": "https://github.com/mohamedmesh99999-lang/lumma-releases/raw/main/lumma-1.2.0.apk",
+  "sha256": "585b4d0817260070f5cabf5d6c33926133efa98b39d427dfdc91041d2160967e",
+  "notes": "النشر والصور شغالين، الصور على Storage، بلاغات البوستات، تسجيل الصنايعية، حذف الحساب، وإصلاحات كتير"
 }
