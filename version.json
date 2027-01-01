@@ -1,7 +1,7 @@
 {
- "versionCode": 25,
- "versionName": "1.2.5",
- "apk": "https://github.com/mohamedmesh99999-lang/lumma-releases/raw/main/lumma-1.2.5.apk",
- "sha256": "643fc1f243cb538c8b34cb212fb1efe0917af4a3fa451eaa3763a0293345520b",
- "notes": "بحث الأصدقاء بالاسم أو رقم الموبايل (تطابق دقيق للرقم ومن غير إظهار أرقام)، ودالة إشعارات push جاهزة على السيرفر"
+ "versionCode": 26,
+ "versionName": "1.2.6",
+ "apk": "https://github.com/mohamedmesh99999-lang/lumma-releases/raw/main/lumma-1.2.6-release.apk",
+ "sha256": "a656ab0238b2bdbbcff47e5a1babf3c6ef88360af8af386715c77c076a5e6bbd",
+ "notes": "إصلاح الهيدر وشريط التابات تحت شريط الحالة (safe area على أندرويد 15)"
 }
