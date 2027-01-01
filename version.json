@@ -1,7 +1,7 @@
 {
- "versionCode": 24,
- "versionName": "1.2.4",
- "apk": "https://github.com/mohamedmesh99999-lang/lumma-releases/raw/main/lumma-1.2.4.apk",
- "sha256": "6450153a77cdb7985e62e534a45cf5c4ec94f8f8ee804c801f9bed4c4d83c3e9",
- "notes": "حالات ٢٤ ساعة، صورة شخصية وغلاف، بروفايل أي حد بزرار أضفه صديق، أصدقاء ورسايل، الجمهورية كلها، ٤ صور وفيديو في البوست"
+ "versionCode": 25,
+ "versionName": "1.2.5",
+ "apk": "https://github.com/mohamedmesh99999-lang/lumma-releases/raw/main/lumma-1.2.5.apk",
+ "sha256": "643fc1f243cb538c8b34cb212fb1efe0917af4a3fa451eaa3763a0293345520b",
+ "notes": "بحث الأصدقاء بالاسم أو رقم الموبايل (تطابق دقيق للرقم ومن غير إظهار أرقام)، ودالة إشعارات push جاهزة على السيرفر"
 }
