@@ -1,6 +1,6 @@
 {
-  "versionCode": 4,
-  "versionName": "1.0.3",
-  "apk": "https://github.com/mohamedmesh99999-lang/lumma-releases/raw/main/lumma-1.0.3.apk",
-  "notes": "مفتاح توقيع ثابت (التحديث يركب فوق القديم) + دخول جوجل أصلي"
+  "versionCode": 5,
+  "versionName": "1.0.4",
+  "apk": "https://github.com/mohamedmesh99999-lang/lumma-releases/raw/main/lumma-1.0.4.apk",
+  "notes": "تشخيص دخول جوجل على الشاشة"
 }
