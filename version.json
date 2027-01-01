@@ -1,6 +1,6 @@
 {
-  "versionCode": 12,
-  "versionName": "1.1.1",
-  "apk": "https://github.com/mohamedmesh99999-lang/lumma-releases/raw/main/lumma-1.1.1.apk",
-  "notes": "إصلاح إذن الموقع و«قريب منك»، الإيميل والرسايل بيفتحوا صح، وتجديد الجلسة تلقائيًا بدل الخروج كل ساعة"
+  "versionCode": 16,
+  "versionName": "1.1.2",
+  "apk": "https://github.com/mohamedmesh99999-lang/lumma-releases/raw/main/lumma-1.1.2.apk",
+  "notes": "استقرار: لو التطبيق وقع بيرجع يفتح لوحده بدل شاشة سودة، وتنضيف الكود القديم"
 }
