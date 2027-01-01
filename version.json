@@ -1,6 +1,6 @@
 {
-  "versionCode": 3,
-  "versionName": "1.0.2",
-  "apk": "https://github.com/mohamedmesh99999-lang/lumma-releases/raw/main/lumma-1.0.2.apk",
-  "notes": "دخول بجوجل من غير متصفح + مسح البوستات من السيرفر"
+  "versionCode": 4,
+  "versionName": "1.0.3",
+  "apk": "https://github.com/mohamedmesh99999-lang/lumma-releases/raw/main/lumma-1.0.3.apk",
+  "notes": "مفتاح توقيع ثابت (التحديث يركب فوق القديم) + دخول جوجل أصلي"
 }
