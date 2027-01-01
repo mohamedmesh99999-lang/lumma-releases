@@ -1,6 +1,6 @@
 {
-  "versionCode": 10,
-  "versionName": "1.0.9",
-  "apk": "https://github.com/mohamedmesh99999-lang/lumma-releases/raw/main/lumma-1.0.9.apk",
-  "notes": "إصلاح شاشة فاضية في 1.0.8"
+  "versionCode": 11,
+  "versionName": "1.1.0",
+  "apk": "https://github.com/mohamedmesh99999-lang/lumma-releases/raw/main/lumma-1.1.0.apk",
+  "notes": "نسخة 1.1.0: تسجيل دخول جوجل بقى فوري من غير أي شاشة وسيطة، وتقوية أمان التطبيق."
 }
