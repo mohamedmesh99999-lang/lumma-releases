@@ -1,7 +1,8 @@
 {
- "versionCode": 27,
- "versionName": "1.2.7",
- "apk": "https://github.com/mohamedmesh99999-lang/lumma-releases/raw/main/lumma-1.2.7-release%20(2).apk",
- "sha256": "6777f935fb16efb4e647e3aae6f095f21c77b75100c6b9d947328598b7740218",
- "notes": "إصلاح الهيدر تحت شريط الحالة على أندرويد 15"
+ "versionCode": 52,
+ "versionName": "1.2.32",
+ "apk": "https://github.com/mohamedmesh99999-lang/lumma-releases/raw/main/lumma-1.2.32.apk",
+ "sha256": "682690a2cac0acde1217983fe9c6a34d48cc776374738182b72c735abf94e5fe",
+ "signingSha1": "46648f15b345dcd803b0a09708497fc3e2a11d59",
+ "notes": "نسخة ١.٢.٣٢"
 }
