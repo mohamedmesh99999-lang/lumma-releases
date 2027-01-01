@@ -1,7 +1,7 @@
 {
-  "versionCode": 20,
-  "versionName": "1.2.0",
-  "apk": "https://github.com/mohamedmesh99999-lang/lumma-releases/raw/main/lumma-1.2.0.apk",
-  "sha256": "585b4d0817260070f5cabf5d6c33926133efa98b39d427dfdc91041d2160967e",
-  "notes": "النشر والصور شغالين، الصور على Storage، بلاغات البوستات، تسجيل الصنايعية، حذف الحساب، وإصلاحات كتير"
+  "versionCode": 21,
+  "versionName": "1.2.1",
+  "apk": "https://github.com/mohamedmesh99999-lang/lumma-releases/raw/main/lumma-1.2.1-release.apk",
+  "sha256": "49da8ef21065e96e0c6057be0171f88fd5475e2d06a5860052464e0b1a17aca9",
+  "notes": "أمان الجداول، المحفوظات، فلتر السعر، بحث في السيرفر، تحميل بوستات أقدم، مشاركة بلينك، وشيل الزراير الميتة"
 }
