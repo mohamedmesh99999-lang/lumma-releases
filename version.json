@@ -1,6 +1,6 @@
 {
-  "versionCode": 11,
-  "versionName": "1.1.0",
-  "apk": "https://github.com/mohamedmesh99999-lang/lumma-releases/raw/main/lumma-1.1.0.apk",
-  "notes": "نسخة 1.1.0: تسجيل دخول جوجل بقى فوري من غير أي شاشة وسيطة، وتقوية أمان التطبيق."
+  "versionCode": 12,
+  "versionName": "1.1.1",
+  "apk": "https://github.com/mohamedmesh99999-lang/lumma-releases/raw/main/lumma-1.1.1.apk",
+  "notes": "إصلاح إذن الموقع و«قريب منك»، الإيميل والرسايل بيفتحوا صح، وتجديد الجلسة تلقائيًا بدل الخروج كل ساعة"
 }
