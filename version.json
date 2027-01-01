@@ -1,6 +1,6 @@
 {
-  "versionCode": 5,
-  "versionName": "1.0.4",
-  "apk": "https://github.com/mohamedmesh99999-lang/lumma-releases/raw/main/lumma-1.0.4.apk",
-  "notes": "تشخيص دخول جوجل على الشاشة"
+  "versionCode": 7,
+  "versionName": "1.0.6",
+  "apk": "https://github.com/mohamedmesh99999-lang/lumma-releases/raw/main/lumma-1.0.6.apk",
+  "notes": "إصلاح إعدادات Play Services اللي كانت بتمنع دخول جوجل"
 }
