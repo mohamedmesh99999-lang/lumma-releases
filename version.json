@@ -1,8 +1,8 @@
 {
- "versionCode": 59,
- "versionName": "1.2.39",
- "apk": "https://github.com/mohamedmesh99999-lang/lumma-releases/raw/main/lumma-1.2.39.apk",
- "sha256": "12ce3f47d4b2726891e2a79ddebd57f6bbf9fb348fc537126f1d66ab87f83a04",
+ "versionCode": 61,
+ "versionName": "1.2.41",
+ "apk": "https://github.com/mohamedmesh99999-lang/lumma-releases/raw/main/lumma-1.2.41.apk",
+ "sha256": "ef8f81692c149e99d8b778e10e208ad9ea116501be48e660e58fd4f428717455",
  "signingSha1": "46648f15b345dcd803b0a09708497fc3e2a11d59",
- "notes": "نسخة ١.٢.٣٩"
+ "notes": "نسخة ١.٢.٤١"
 }
